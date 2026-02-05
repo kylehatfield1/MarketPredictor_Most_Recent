@@ -1,0 +1,39 @@
+Best results overall.
+Training time: 0 days 00:01:20.527229
+Best mae: 0.7997041940689087
+Best First 5 mae: 0.8466393351554871
+Best Last 5 mae: 1.0293093919754028
+Interval: 240 minutes
+Layers: 1
+Model Width Multiplier: 3
+Batch size: 32
+Dropout Within: 0.1
+Dropout Between: 0.0
+L1: 0.0
+L2: 0.0
+Learning rate: 0.0005
+Normalize Layer: Layer
+Dense Layers: 0
+Model Shape: funnel
+
+Best Results for each interval.
+Interval: 240 minutes
+Training time: 0 days 00:01:20.527229
+Best mae: 0.7997041940689087
+Best Frist 5 mae: 0.8466393351554871
+Best Last 5 mae: 1.0293093919754028
+Layers: 1
+Model Width Multiplier: 3
+Batch size: 32
+Dropout Within: 0.1
+Dropout Between: 0.0
+L1: 0.0
+L2: 0.0
+Learning rate: 0.0005
+Normalize Layer: Layer
+Dense Layer: 0
+Model Shape: funnel
+bidirectional: False
+
+--------------
+

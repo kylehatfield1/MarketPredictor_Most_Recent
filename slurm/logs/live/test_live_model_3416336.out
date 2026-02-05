@@ -1,0 +1,80 @@
+2024-10-05 19:55:49.616679: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2024-10-05 19:55:49.820736: E tensorflow/stream_executor/cuda/cuda_blas.cc:2981] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2024-10-05 19:55:52.782913: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /opt/ohpc/pub/mpi/openmpi3-gnu8/3.1.4/lib:/opt/ohpc/pub/compiler/gcc/8.3.0/lib64:/home/u4/kylehatfield/Programs/mamba/envs/TraderBot/lib:/home/u4/kylehatfield/Programs/mamba/envs/TraderBot/lib
+2024-10-05 19:55:52.783031: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /opt/ohpc/pub/mpi/openmpi3-gnu8/3.1.4/lib:/opt/ohpc/pub/compiler/gcc/8.3.0/lib64:/home/u4/kylehatfield/Programs/mamba/envs/TraderBot/lib:/home/u4/kylehatfield/Programs/mamba/envs/TraderBot/lib
+2024-10-05 19:55:52.783047: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Cannot dlopen some TensorRT libraries. If you would like to use Nvidia GPU with TensorRT, please make sure the missing libraries mentioned above are installed properly.
+Last trade ID: 1728177304798961608
+STOP ID :
+1728183350429860300
+False
+Loading trade data.
+Converting to DataFrame.
+Calculating total volume per interval.
+Building OHLC.
+Calculating percent change in close prices.
+Building volume stats.
+Building number of trades.
+Building ATR.
+Building Stochastic Oscillator.
+Building Williams %R.
+Building On-Balance Volume (OBV).
+Building Commodity Channel Index (CCI).
+Building Rolling Volatility.
+Building Price Rate of Change (ROC).
+Building Cumulative Returns.
+Building OHLC ratios.
+Building VWAP.
+Building Buy/Sell ratio.
+Building OFI.
+Building momentum and trend indicators.
+Building Bollinger Bands.
+Building RSI.
+Building MACD.
+Building liquidity ratio.
+Handling NaNs from rolling calculations.
+2024-10-05 19:56:51.914166: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2024-10-05 19:56:52.535942: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 15387 MB memory:  -> device: 0, name: Tesla P100-PCIE-16GB, pci bus id: 0000:86:00.0, compute capability: 6.0
+Interval: 240 Days back: 4 Steps back: 24
+y_train min: -10.470553
+y_train max: 14.857431
+y_train mean: 0.014790766
+y_train median: 0.019395351
+
+y_test min: -4.486188
+y_test max: 3.8317213
+y_test mean: 0.03022727
+y_test median: -0.0012029434
+len market stats: 8217
+len X_train: 7808
+len X_test: 361
+len y_train: 7808
+len y_test: 361
+Model: "model"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ input_1 (InputLayer)        [(None, 24, 38)]          0         
+                                                                 
+ lstm (LSTM)                 (None, 24, 114)           69768     
+                                                                 
+ layer_normalization (LayerN  (None, 24, 114)          228       
+ ormalization)                                                   
+                                                                 
+ lstm_1 (LSTM)               (None, 57)                39216     
+                                                                 
+ layer_normalization_1 (Laye  (None, 57)               114       
+ rNormalization)                                                 
+                                                                 
+ dense (Dense)               (None, 1)                 58        
+                                                                 
+=================================================================
+Total params: 109,384
+Trainable params: 109,384
+Non-trainable params: 0
+_________________________________________________________________
+Epoch 1/700
+2024-10-05 19:56:59.221798: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+  1/244 [..............................] - ETA: 15:54 - loss: 0.6009 - mae: 0.6372 12/244 [>.............................] - ETA: 1s - loss: 0.4485 - mae: 0.5344    23/244 [=>............................] - ETA: 1s - loss: 0.2886 - mae: 0.4069 33/244 [===>..........................] - ETA: 1s - loss: 0.2255 - mae: 0.3513 44/244 [====>.........................] - ETA: 0s - loss: 0.1842 - mae: 0.3124 55/244 [=====>........................] - ETA: 0s - loss: 0.1568 - mae: 0.2839 66/244 [=======>......................] - ETA: 0s - loss: 0.1371 - mae: 0.2622 77/244 [========>.....................] - ETA: 0s - loss: 0.1221 - mae: 0.2444 88/244 [=========>....................] - ETA: 0s - loss: 0.1111 - mae: 0.2314 99/244 [===========>..................] - ETA: 0s - loss: 0.1023 - mae: 0.2212110/244 [============>.................] - ETA: 0s - loss: 0.0948 - mae: 0.2118121/244 [=============>................] - ETA: 0s - loss: 0.0895 - mae: 0.2061132/244 [===============>..............] - ETA: 0s - loss: 0.0842 - mae: 0.1993143/244 [================>.............] - ETA: 0s - loss: 0.0801 - mae: 0.1940154/244 [=================>............] - ETA: 0s - loss: 0.0760 - mae: 0.1884165/244 [===================>..........] - ETA: 0s - loss: 0.0723 - mae: 0.1833176/244 [====================>.........] - ETA: 0s - loss: 0.0695 - mae: 0.1793187/244 [=====================>........] - ETA: 0s - loss: 0.0669 - mae: 0.1754198/244 [=======================>......] - ETA: 0s - loss: 0.0644 - mae: 0.1720209/244 [========================>.....] - ETA: 0s - loss: 0.0621 - mae: 0.1686220/244 [==========================>...] - ETA: 0s - loss: 0.0599 - mae: 0.1652231/244 [===========================>..] - ETA: 0s - loss: 0.0581 - mae: 0.1621242/244 [============================>.] - ETA: 0s - loss: 0.0561 - mae: 0.1591WARNING:absl:Found untraced functions such as lstm_cell_layer_call_fn, lstm_cell_layer_call_and_return_conditional_losses, lstm_cell_1_layer_call_fn, lstm_cell_1_layer_call_and_return_conditional_losses while saving (showing 4 of 4). These functions will not be directly callable after loading.
+Oct 05 19:57:10.423632 23716 slurmstepd   0x2af0498f1700: error: *** JOB 3416336 ON i17n3 CANCELLED AT 2024-10-05T19:57:10 ***

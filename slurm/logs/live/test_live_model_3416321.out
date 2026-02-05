@@ -1,0 +1,28 @@
+2024-10-05 18:34:10.535946: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2024-10-05 18:34:10.732901: E tensorflow/stream_executor/cuda/cuda_blas.cc:2981] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2024-10-05 18:34:12.098579: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /opt/ohpc/pub/mpi/openmpi3-gnu8/3.1.4/lib:/opt/ohpc/pub/compiler/gcc/8.3.0/lib64:/home/u4/kylehatfield/Programs/mamba/envs/TraderBot/lib:/home/u4/kylehatfield/Programs/mamba/envs/TraderBot/lib
+2024-10-05 18:34:12.098936: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /opt/ohpc/pub/mpi/openmpi3-gnu8/3.1.4/lib:/opt/ohpc/pub/compiler/gcc/8.3.0/lib64:/home/u4/kylehatfield/Programs/mamba/envs/TraderBot/lib:/home/u4/kylehatfield/Programs/mamba/envs/TraderBot/lib
+2024-10-05 18:34:12.098954: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Cannot dlopen some TensorRT libraries. If you would like to use Nvidia GPU with TensorRT, please make sure the missing libraries mentioned above are installed properly.
+Last trade ID: 1728178122133099504
+STOP ID :
+1728178439418880256
+False
+Traceback (most recent call last):
+  File "/xdisk/msbarker/ecol346/khatfield/predictor/live_predictions.py", line 148, in <module>
+    make_live_predictions(240)
+  File "/xdisk/msbarker/ecol346/khatfield/predictor/live_predictions.py", line 42, in make_live_predictions
+    model, buy_tolerance, sell_tolerance = TrainLiveModel.train_live_model(interval)
+  File "/xdisk/msbarker/ecol346/khatfield/predictor/TrainLiveModel.py", line 53, in train_live_model
+    X_train, y_train, X_test, y_test, current_prices_test, current_price_changes_test = tables.build_live_training_data(interval)
+  File "/xdisk/msbarker/ecol346/khatfield/predictor/AttributeTables.py", line 99, in build_live_training_data
+    trade_data.UpdateTradeData()
+  File "/xdisk/msbarker/ecol346/khatfield/predictor/krakenTradeData.py", line 54, in UpdateTradeData
+    self._getTradeDataFromServer()
+  File "/xdisk/msbarker/ecol346/khatfield/predictor/krakenTradeData.py", line 102, in _getTradeDataFromServer
+    self._dumpTradeData(rawTradeData)
+  File "/xdisk/msbarker/ecol346/khatfield/predictor/krakenTradeData.py", line 250, in _dumpTradeData
+    priorTradeData = np.load(tradeDataSavePath)
+  File "/home/u4/kylehatfield/Programs/mamba/envs/TraderBot/lib/python3.10/site-packages/numpy/lib/npyio.py", line 435, in load
+    raise ValueError("Cannot load file containing pickled data "
+ValueError: Cannot load file containing pickled data when allow_pickle=False

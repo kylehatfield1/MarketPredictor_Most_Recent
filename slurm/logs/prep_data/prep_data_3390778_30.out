@@ -1,0 +1,52 @@
+2024-09-24 18:35:16.643499: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2024-09-24 18:35:16.846092: E tensorflow/stream_executor/cuda/cuda_blas.cc:2981] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2024-09-24 18:35:18.215520: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /opt/ohpc/pub/mpi/openmpi3-gnu8/3.1.4/lib:/opt/ohpc/pub/compiler/gcc/8.3.0/lib64:/home/u4/kylehatfield/Programs/mamba/envs/TraderBot/lib:/home/u4/kylehatfield/Programs/mamba/envs/TraderBot/lib
+2024-09-24 18:35:18.215849: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory; LD_LIBRARY_PATH: /opt/ohpc/pub/mpi/openmpi3-gnu8/3.1.4/lib:/opt/ohpc/pub/compiler/gcc/8.3.0/lib64:/home/u4/kylehatfield/Programs/mamba/envs/TraderBot/lib:/home/u4/kylehatfield/Programs/mamba/envs/TraderBot/lib
+2024-09-24 18:35:18.215866: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Cannot dlopen some TensorRT libraries. If you would like to use Nvidia GPU with TensorRT, please make sure the missing libraries mentioned above are installed properly.
+Loading trade data.
+Converting to DataFrame.
+Calculating total volume per interval.
+Building OHLC.
+Calculating percent change in close prices.
+Building volume stats.
+Building number of trades.
+Building ATR.
+Building Stochastic Oscillator.
+Building Williams %R.
+Building On-Balance Volume (OBV).
+Building Commodity Channel Index (CCI).
+Building Rolling Volatility.
+Building Price Rate of Change (ROC).
+Building Cumulative Returns.
+Building OHLC ratios.
+Building VWAP.
+Building Buy/Sell ratio.
+Building OFI.
+Building momentum and trend indicators.
+Building Bollinger Bands.
+Building RSI.
+Building MACD.
+Building liquidity ratio.
+Handling NaNs from rolling calculations.
+2024-09-24 18:36:22.894988: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2024-09-24 18:36:23.843472: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 15387 MB memory:  -> device: 0, name: Tesla P100-PCIE-16GB, pci bus id: 0000:0b:00.0, compute capability: 6.0
+Build Tables regular
+Building Attribute tables
+Interval: 30 Days back: 1 Steps back: 48
+y_train min: -11.2137375
+y_train max: 13.261091
+y_train mean: 0.002482387
+y_train median: 0.0011492196
+
+y_test min: -5.1214776
+y_test max: 4.6247854
+y_test mean: -0.0028105737
+y_test median: 0.0
+len market stats: 65097
+len X_train: 62313
+len X_test: 2689
+len y_train: 62313
+len y_test: 2689
+len current_prices_test: 2689

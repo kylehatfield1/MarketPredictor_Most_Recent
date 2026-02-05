@@ -1,0 +1,15 @@
+*.pyc
+*.csv
+*.spydata
+*.pickle
+*.npy
+*.date
+*.feather
+*.Result
+predictor/__pycache__/
+*.h5
+*.png
+*.key
+predictor/Data/
+predictor/Models/
+predictor/build/
